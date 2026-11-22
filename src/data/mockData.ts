@@ -229,13 +229,45 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     architectureOverview: 'Built for high-volume content distribution with programmatic SEO architecture, instant edge caching, dynamic OpenGraph card generation, and sub-second full-text search. Includes structured multi-category taxonomy, newsletter subscriber funnels, and zero-cumulative-layout-shift typography.'
   },
   {
+    id: 'group-pyramids',
+    title: 'Group Pyramids | Building Industries. Connecting Global Markets.',
+    description: 'Multi-industry corporate conglomerate headquarters uniting freight forwarding, enterprise software engineering, global trade sourcing, and real estate development.',
+    tags: ['ENTERPRISE PORTAL', 'NEXT.JS', 'CONGLOMERATE'],
+    imageUrl: 'https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=80&w=1200&auto=format&fit=crop',
+    liveUrl: 'https://grouppyramid.vercel.app/',
+    colSpanDesktop: 'md:col-span-2 lg:col-span-2',
+    stats: [
+      { label: 'Operating Divisions', value: '4 Ventures' },
+      { label: 'Global Reach', value: '140+ Ports' },
+      { label: 'Core Web Vitals', value: '99/100' }
+    ],
+    stack: ['Next.js App Router', 'Tailwind CSS', 'TypeScript', 'Turbopack', 'Vercel Edge'],
+    architectureOverview: 'Architected as an executive holding-group digital gateway connecting Pyramid Pakistan, Pyrasoft, Pyra Trades, and Pyra States. Features interactive multi-company navigation, cross-division corporate inquiry routing, and bespoke architectural typography.'
+  },
+  {
+    id: 'hyper-shift',
+    title: 'Hyper Shift | Multi-Category Tech & Lifestyle E-Commerce',
+    description: 'Modern direct-to-consumer storefront for consumer electronics, gaming hardware, smartwatches, and audio gear featuring real-time flash deals and dynamic category filtering.',
+    tags: ['TECH E-COMMERCE', 'NEXT.JS', 'HEADLESS CMS'],
+    imageUrl: 'https://images.unsplash.com/photo-1550009158-9ebf69173e03?q=80&w=1200&auto=format&fit=crop',
+    liveUrl: 'https://hypershift-drab.vercel.app/',
+    colSpanDesktop: 'md:col-span-2 lg:col-span-2',
+    stats: [
+      { label: 'Product Verticals', value: '9 Categories' },
+      { label: 'Storefront TTFB', value: '<120ms' },
+      { label: 'Deal Engine', value: 'Real-Time' }
+    ],
+    stack: ['Next.js', 'Tailwind CSS', 'Headless CMS', 'Dynamic Filtering', 'Vercel Edge'],
+    architectureOverview: 'Engineered with multi-faceted category filtering across Gaming, Smart Watches, Audio, and Home Appliances, paired with a live Hot Deals showcase, integrated editorial blog module, and instant cart state persistence.'
+  },
+  {
     id: 'pyramid-pakistan',
     title: 'Pyramid Pakistan | Multimodal Freight & Global Logistics',
     description: 'Modern multimodal freight forwarding and logistics platform connecting air, sea, road, and warehousing with sub-minute automated rate quotes and real-time cargo container tracking.',
     tags: ['LOGISTICS & FREIGHT', 'NEXT.JS', 'GLOBAL CARGO'],
     imageUrl: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1200&auto=format&fit=crop',
     liveUrl: 'https://pyramidpakistan.vercel.app/',
-    colSpanDesktop: 'md:col-span-2 lg:col-span-2',
+    colSpanDesktop: 'md:col-span-1 lg:col-span-1',
     stats: [
       { label: 'Global Ports', value: '140+ Hubs' },
       { label: 'Quote Speed', value: '<60s' },
@@ -266,6 +298,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     description: 'An advanced AI-powered crop monitoring and agronomist platform. Built for precision agriculture with real-time monitoring and intelligent data analysis.',
     tags: ['AI', 'AGRONOMY', 'PRECISION AG'],
     imageUrl: 'https://images.unsplash.com/photo-1625246333195-78d9c38ad449?q=80&w=1200&auto=format&fit=crop',
+    liveUrl: 'https://agri-bot.rcai.com.pk/login',
     colSpanDesktop: 'md:col-span-1 lg:col-span-1',
     stats: [
       { label: 'Crop Analysis Latency', value: '450ms' },
@@ -281,7 +314,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     description: 'A luxury hospitality platform featuring real-time reservation systems and curated artisan experiences. Built for performance and visual elegance.',
     tags: ['HOSPITALITY', 'NEXT.JS', 'RESERVATIONS'],
     imageUrl: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1200&auto=format&fit=crop',
-    colSpanDesktop: 'md:col-span-2 lg:col-span-1',
+    colSpanDesktop: 'md:col-span-1 lg:col-span-1',
     stats: [
       { label: 'Table Confirmation', value: 'Instant' },
       { label: 'Peak Concurrency', value: '15k visits/hr' },

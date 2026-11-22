@@ -22,7 +22,15 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onSelectProj
     }
     if (activeFilter === 'enterprise') {
       return PORTFOLIO_PROJECTS.filter((p) =>
-        p.tags.some((t) => t.includes('AI') || t.includes('PHARMA') || t.includes('AGRONOMY') || t.includes('LOGISTICS') || t.includes('FREIGHT'))
+        p.tags.some(
+          (t) =>
+            t.includes('AI') ||
+            t.includes('PHARMA') ||
+            t.includes('AGRONOMY') ||
+            t.includes('LOGISTICS') ||
+            t.includes('FREIGHT') ||
+            t.includes('ENTERPRISE')
+        )
       );
     }
     if (activeFilter === 'media') {
