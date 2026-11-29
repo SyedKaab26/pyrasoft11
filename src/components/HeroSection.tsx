@@ -14,16 +14,16 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartProject }) => {
 
       <div className="max-w-[1280px] w-full mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_360px] items-center gap-10 lg:gap-16">
         <div className="flex flex-col items-center lg:items-start text-center lg:text-left space-y-7">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-white/10 bg-[#0e121b] text-slate-300 text-xs font-mono tracking-wide">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-white/10 bg- text-slate-300 text-xs font-mono tracking-wide">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-            <span>Open to Software &amp; Engineering Opportunities &bull; 2026</span>
+            <span>Open to Software &amp; Engineering Opportunities</span>
           </div>
 
           <div>
             <p className="text-sm sm:text-base font-mono text-[#e5b842] mb-3">Syed Muhammad Kaab</p>
             <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white leading-[1.08] max-w-4xl">
               Full-Stack Software Engineer
-              <span className="block text-slate-300">&amp; Petroleum Technologist</span>
+              <span className="block text-slate-300">&amp; A Petroleum Technology Student</span>
             </h1>
           </div>
 
@@ -34,12 +34,27 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartProject }) => {
           <div className="flex flex-wrap justify-center lg:justify-start items-center gap-4 text-xs font-mono text-slate-400">
             <div className="flex items-center gap-2">
               <span className="text-[#e5b842] font-semibold">01.</span>
-              <span>Full-Stack Development</span>
+              <span>Oil & Gas Engineer</span>
             </div>
             <span className="text-slate-700 hidden sm:inline">&bull;</span>
             <div className="flex items-center gap-2">
               <span className="text-[#e5b842] font-semibold">02.</span>
-              <span>Petroleum Technology</span>
+              <span>PERN Stack Developer</span>
+            </div>
+            <span className="text-slate-700 hidden sm:inline">&bull;</span>
+            <div className="flex items-center gap-2">
+              <span className="text-[#e5b842] font-semibold">03.</span>
+              <span>AI Engineer</span>
+            </div>
+            <span className="text-slate-700 hidden sm:inline">&bull;</span>
+            <div className="flex items-center gap-2">
+              <span className="text-[#e5b842] font-semibold">04.</span>
+              <span>Content Writer</span>
+            </div>
+            <span className="text-slate-700 hidden sm:inline">&bull;</span>
+            <div className="flex items-center gap-2">
+              <span className="text-[#e5b842] font-semibold">05.</span>
+              <span>App Developer</span>
             </div>
           </div>
 
