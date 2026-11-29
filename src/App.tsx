@@ -8,6 +8,7 @@ import { ThemeProvider } from './context/ThemeContext';
 import KineticGrid from './components/ui/kinetic-grid';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
+import { AboutSection } from './components/AboutSection';
 import { TechStackMarquee } from './components/TechStackMarquee';
 import { ServicesSection } from './components/ServicesSection';
 import { ProcessSection } from './components/ProcessSection';
@@ -52,6 +53,9 @@ function AppContent() {
       <main className="flex-grow">
         {/* Hero Section */}
         <HeroSection onStartProject={scrollToContact} />
+
+        {/* About and Education */}
+        <AboutSection />
 
         {/* Core Technologies */}
         <TechStackMarquee />
